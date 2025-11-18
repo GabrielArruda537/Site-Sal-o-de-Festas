@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galeria — Casa de Festas Aurora</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container">
+<h1 class="brand">Casa de Festas Aurora</h1>
+<nav class="main-nav">
+<a href="index.html">Início</a>
+<a href="sobre.html">Sobre</a>
+<a href="pacotes.html">Pacotes</a>
+<a href="galeria.html">Galeria</a>
+<a href="contato.html">Contato</a>
+</nav>
+<button class="menu-toggle" aria-label="Abrir menu">☰</button>
+</div>
+</header>
+
+
+<main class="container content">
+<h2>Galeria de eventos</h2>
+<p>Imagens dos ambientes e decorações. Substitua os arquivos em /images pelos seus.</p>
+
+
+<div class="gallery">
+<img src="images/evento1.jpg" alt="Evento 1">
+<img src="images/evento2.jpg" alt="Evento 2">
+<img src="images/evento3.jpg" alt="Evento 3">
+<img src="images/evento4.jpg" alt="Evento 4">
+</div>
+</main>
+
+
+<footer class="site-footer">
+<div class="container">
+<div>
+<strong>Casa de Festas Aurora</strong>
+<p>Av. Exemplo, 123 — Bairro da Alegria • Cidade/UF</p>
+</div>
+<div>
+<p>Telefone: (11) 99999-9999</p>
+<p>Email: contato@aurorafestas.com.br</p>
+</div>
+</div>
+</footer>
+
+
+<script>
+document.querySelector('.menu-toggle').addEventListener('click', function(){
+document.querySelector('.main-nav').classList.toggle('open');
+});
+</script>
+</body>
+</html>
